@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+
+# Browser profiles & local state
+ig_session_profile/
+logs/
+outputs/
+export/
+raw_footage/
+draft_media/
+data/*.json
+__pycache__/
+*.pyc
+.venv/
+node_modules/
